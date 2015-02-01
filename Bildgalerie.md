@@ -1,1 +1,14 @@
-Pictures
+Die denkbaren Verwendungszwecks für unsere flexible Datenbank oder Big Data Anbindung sind so vielfältig, dass am besten ein paar Bilder die bisherigen Einsatzbereiche erläutern....
+
+![Management Cockpit Ansicht](https://www.pinterest.com/pin/160229699218465581/)
+
+![Artikel Detailanzeige](https://www.pinterest.com/pin/160229699218447626/)
+
+![Single sign on](https://www.pinterest.com/pin/160229699218447622/)
+
+![Globalsuche in Stammdaten](https://www.pinterest.com/pin/160229699218447623/)
+
+![Simulationen jeglicher Art](https://www.pinterest.com/pin/160229699218287152/)
+
+![Individuelle Maskenfolge](https://www.pinterest.com/pin/160229699217192387/)
+
