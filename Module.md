@@ -2,5 +2,5 @@ Neu ist die Unterstützung von Tablet PCs und BYOD-Infrastrukturen, sowie Geo-Da
 
 Alle Menü-Strukturen sind auf Lese-Freundlichkeit auch für zukünftige Nutzung auf Uhren und Datenbrillen ausgelegt.
 
-Hintergrund sind die schnell wachsenden Technologie-Anforderungen und Erwartungshaltung der Generation Y und jungen Fachkräften. Selbstverständlich ist unser App-Konzept als Whitelabel Format ausgelegt, so dass Sie innerhalb Ihrer Firmenfarben und Wording eine umgehende Orientierung ermöglichen können. Gleiches gilt für Benutzerprofil hinterlegte Landessprachen und Push-Dienste.
+Hintergrund sind die schnell wachsenden Technologie-Anforderungen und Erwartungshaltung der Generation Y und jungen Fachkräfte. Selbstverständlich ist unser App-Konzept als Whitelabel Format ausgelegt, so dass Sie innerhalb Ihrer Firmenfarben und Wording eine umgehende Orientierung ermöglichen können. Gleiches gilt für Benutzerprofil hinterlegte Landessprachen und Push-Dienste.
 
