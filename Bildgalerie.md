@@ -2,13 +2,13 @@ Die denkbaren Verwendungsbereiche für unsere flexible Datenbank oder Big Data A
 
 [Management Cockpit Ansicht](https://www.pinterest.com/pin/160229699218465581/)
 
-![Artikel Detailanzeige](https://www.pinterest.com/pin/160229699218447626/)
+[Artikel Detailanzeige](https://www.pinterest.com/pin/160229699218447626/)
 
-![Single sign on](https://www.pinterest.com/pin/160229699218447622/)
+[Single sign on](https://www.pinterest.com/pin/160229699218447622/)
 
-![Globalsuche in Stammdaten](https://www.pinterest.com/pin/160229699218447623/)
+[Globalsuche in Stammdaten](https://www.pinterest.com/pin/160229699218447623/)
 
-![Simulationen jeglicher Art](https://www.pinterest.com/pin/160229699218287152/)
+[Simulationen jeglicher Art](https://www.pinterest.com/pin/160229699218287152/)
 
-![Individuelle Maskenfolge](https://www.pinterest.com/pin/160229699217192387/)
+[Individuelle Maskenfolge](https://www.pinterest.com/pin/160229699217192387/)
 
