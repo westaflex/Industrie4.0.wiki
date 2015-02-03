@@ -1,1 +1,3 @@
-Welcome to the Industrie4.0 wiki!
+_**START**seite der **Industrie 4.0** Wissensdatenbank!_
+
+Die modernen Schlagworte,  
